@@ -1,4 +1,4 @@
-///// LOGQ = (49-58) 
+///// DSP EFFICIENT MULT FOR LOGQ = (49-58) 
 //module intmul 
 //#(
 //    parameter LOGQ       = 52,
@@ -144,7 +144,7 @@
 ////
 //
 
-// BILAL's INTMULT for 60 to 64 bits (and beyond)
+// DSP EFFICIENT INTMULT for 60 to 64 bits (and beyond)
 `timescale 1ns / 1ps
 
 module intmul 
